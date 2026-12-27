@@ -241,6 +241,7 @@ em{font-style:normal;color:var(--crim);font-weight:700}.ky{display:flex;flex-wra
 @media(max-width:900px){.tq-g{grid-template-columns:1fr}}
 .tq-m ol li{list-style:decimal}.hd9 .lk{font-size:1rem}
 .sq-t{display:flex;flex-wrap:wrap;gap:10px 16px;margin:6px 0 10px}.sq-o table{min-width:0;max-width:640px}.sq-k{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}.sq-k span{background:#f6f8fb;border-left:5px solid #1f6f78;border-radius:7px;padding:6px 12px}.sq-k b{color:#a51c30;margin-right:5px}
+#dup9>.dp{padding:0;border:0;min-height:0}
 </style></head><body><a class="skip" href="#main">Skip to the work sample</a><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="pp" viewBox="0 0 20 30"><circle cx="10" cy="6.4" r="5.4"/><path d="M1.5 30V21.500a8.500 8.500 0 0 1 17 0V30z"/></symbol>
 <symbol id="i-talk" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 9h8M8 12h5"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h13v16H7a2 2 0 0 1-2-2z"/><path d="M5 18a2 2 0 0 1 2-2h11M9 8h5"/></symbol>
@@ -255,7 +256,7 @@ em{font-style:normal;color:var(--crim);font-weight:700}.ky{display:flex;flex-wra
 <nav class="sb" aria-label="Sections"><div class="wrap" id="sb"></div></nav>
 <main id="main" tabindex="-1"><div class="op tod" id="top"><div class="wrap"><div id="hk"></div><button class="iv9" id="iv9" type="button" data-pop="intro" aria-label="Watch the intro, 1 minute 20 seconds"></button><div class="hx9" id="hx"></div></div></div>
 <div class="wrap"><div id="wi" aria-live="polite"></div><div class="tod"><h2 class="sh9">The posting’s 19 duties, in its order. Choose one to see the work.</h2><div id="dmap"></div><div class="hd9"><h2 class="sh9">What needs a hand this week</h2><button class="lk" data-pop="monday">Who decides, and by when ›</button></div><div class="hero" id="hero"></div><h2 class="sh9">Four measures to report every month</h2><div class="kp" id="kp"></div><div id="pix"></div></div><div id="bands"></div></div></main>
-<footer><div class="wrap"><div class="go"><a class="bt" href="mailto:Narissa.K9@proton.me">Email Narissara</a><a class="bt" href="career-profile.html" target="_blank" rel="noopener">Career profile ↗</a><button class="bt" data-pop="src">Sources and sample data</button></div>Work sample by Narissara Khomkhai for the Associate Director, Stewardship role, Harvard Kennedy School (004691SR). Everything about donors, funds and students is invented. Plans are proposals. Version 3.3 · December 27, 2026</div></footer>
+<footer><div class="wrap"><div class="go"><a class="bt" href="mailto:Narissa.K9@proton.me">Email Narissara</a><a class="bt" href="career-profile.html" target="_blank" rel="noopener">Career profile ↗</a><button class="bt" data-pop="src">Sources and sample data</button></div>Work sample by Narissara Khomkhai for the Associate Director, Stewardship role, Harvard Kennedy School (004691SR). Everything about donors, funds and students is invented. Plans are proposals. Version 3.4 · December 27, 2026</div></footer>
 <div class="pa" role="group" aria-label="Move between sections"><button type="button" id="pv" aria-label="Previous section">‹</button><span id="pn" aria-live="polite"></span><button type="button" id="nt" aria-label="Next section">›</button></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="mk2" id="mask" role="dialog" aria-modal="true" aria-labelledby="mtt"><div class="md"><header><h2 id="mtt"></h2><span style="white-space:nowrap"><button type="button" class="x" id="mbk" hidden>‹ Back</button> <button type="button" class="x" id="mcl" data-close>Close</button></span></header><div class="mdb" id="mbb"></div></div></div>
@@ -777,7 +778,7 @@ const POP={
 
 /* popup mechanics */
 let CUR='',STK=[],last=null;
-const WIDE=/^(raci|acc|ai|s96|funds|budget|index|reps|flow|risk|goals|weeks|log|evid|year|signals|emails|mail|cmail|voices|case|intro|who|auto|levels|sops|hks|monday|photo|stage|help|team|sit)$/;
+const WIDE=/^(raci|acc|ai|s96|funds|budget|index|reps|flow|risk|goals|weeks|log|evid|year|signals|emails|mail|cmail|voices|case|intro|who|auto|levels|sops|hks|monday|photo|stage|help|team|sit|du)$/;
 function pop(k,back){const i=k.indexOf(':'),n=i<0?k:k.slice(0,i),p=(()=>{try{return POP[n]&&POP[n](i<0?'':k.slice(i+1))}catch(e){return null}})();if(!p)return;const on=$('#mask').classList.contains('on');if(!on){last=document.activeElement;STK=[]}else if(!back&&CUR&&CUR!=k)STK.push(CUR);if(!back)S.notes=0;const q=back?p:POP[n](i<0?'':k.slice(i+1));CUR=k;$('#mtt').textContent=q[0];$('#mbb').innerHTML=q[1];$('.md').classList.toggle('wd',WIDE.test(n));$('#mbk').hidden=!STK.length;$('#mask').classList.add('on');document.body.style.overflow='hidden';if(!back||back=='b')$('#mask').scrollTop=0;if(n=='index'){S.ixt='';S.ixa='';ixl('');$('#ixq').focus()}else if(back!='s')$('#mcl').focus()}
 function shut(){if(!$('#mask').classList.contains('on'))return;$('#mask').classList.remove('on');$('#v9')&&$('#v9').pause();document.body.style.overflow='';CUR='';STK=[];const s=last&&(document.contains(last)?last:last.dataset&&last.dataset.pop&&$(`[data-pop="${last.dataset.pop}"]`));if(s)s.focus({preventScroll:true})}
 const again=s=>{draw();if(CUR){pop(CUR,'s');const e=s&&$(s);(e||$('#mcl')).focus({preventScroll:true})}else if(s){const e=$(s);if(e)e.focus({preventScroll:true})}};
@@ -1133,8 +1134,10 @@ draw=(f=>()=>{f();$('#dmap').innerHTML=dmap()})(draw);
 const vis=()=>{$('#main').dataset.s=cur;$$('#sb>div').forEach((d,i)=>d.classList.toggle('on',i==cur));const q=cur>0&&cur<5?DU.find(x=>x.i==cur&&x.j==S.du[x.a]):0;$('#pn').textContent=q?`${q.n} · duty ${DU.indexOf(q)+1} of 19`:SN[cur];$('#pv').disabled=!cur;$('#nt').disabled=cur==5};
 mark=()=>vis();
 const top9=()=>{const m=$('#main').getBoundingClientRect().top+scrollY-56;scrollTo({top:cur?m:0,behavior:'instant'})};
-go=i=>{shut();if(i<0||i>5)return;const m=$('#main');m.classList.add('f');cur=i;setTimeout(()=>{vis();top9();hs(HS[i]);m.classList.remove('f')},160)};
-const du=(a,j,foc)=>{shut();const m=$('#main'),i=AREAS.findIndex(x=>x.id==a)+1;m.classList.add('f');cur=i;setTimeout(()=>{S.du[a]=+j;draw();vis();const s=$('#'+a).getBoundingClientRect();if(innerWidth<900){const b=$(`[data-du="${a}:${j}"].db`).getBoundingClientRect();scrollTo({top:b.top+scrollY-64,behavior:'instant'})}else if(s.top<0||s.top>300)top9();m.classList.remove('f');hs(HS[i]+'-'+(+j+1));if(foc){const b=$(`.db[data-du="${a}:${j}"]`);b&&b.focus({preventScroll:true})}},160)};
+/* the page changes at once, then fades in, so quick clicks are never lost */
+const fade9=()=>{const m=$('#main');if(m.animate&&!matchMedia('(prefers-reduced-motion:reduce)').matches)m.animate([{opacity:0},{opacity:1}],{duration:260,easing:'ease-out'})};
+go=i=>{shut();if(i<0||i>5)return;cur=i;vis();top9();hs(HS[i]);fade9()};
+const du=(a,j,foc)=>{shut();cur=AREAS.findIndex(x=>x.id==a)+1;S.du[a]=+j;draw();vis();const s=$('#'+a).getBoundingClientRect(),b=$(`.db[data-du="${a}:${j}"]`);if(innerWidth<900)scrollTo({top:b.getBoundingClientRect().top+scrollY-64,behavior:'instant'});else if(s.top<0||s.top>300)top9();hs(HS[cur]+'-'+(+j+1));if(foc)b.focus({preventScroll:true});fade9()};
 const step9=d=>{const k=cur==0?-1:cur==5?DU.length:DU.findIndex(x=>x.i==cur&&x.j==S.du[x.a]),n=k+d;n<0?go(0):n>=DU.length?go(5):du(DU[n].a,DU[n].j)};
 document.addEventListener('click',e=>{const t=e.target.closest('[data-du],#pv,#nt,[data-go]');if(!t)return;e.stopImmediatePropagation();if(t.dataset.du){const[a,j]=t.dataset.du.split(':');return du(a,j,1)}if(t.dataset.go!=null){const i=+t.dataset.go;return i&&i<5?du(AREAS[i-1].id,0):go(i)}step9(t.id=='nt'?1:-1)},true);
 const dland=()=>{const m=location.hash.match(/^#(strategy|writing|recognition|operations)-(\d)$/);if(m){const i=HS.indexOf(m[1]);if(area('a'+i).d[m[2]-1])du('a'+i,m[2]-1)}};
@@ -1151,7 +1154,11 @@ Object.assign(POP,{
  hold:k=>{const o=D.obligations.filter(mine).filter(x=>stat(x)!='sent'&&!ok(x,k));return[`${WHO[k][0]}: ${o.length} waiting`,`<p><b>${WHO[k][1]}</b> gives this yes.</p>${L(o,'Nothing is waiting here.')}`]}});
 delete POP.duty;
 IDX=(f=>()=>{const x=f().filter(q=>q.t!='Duty');AREAS.forEach((a,i)=>a.d.forEach((d,j)=>x.push({s:i+1,t:'Duty',n:`${i+1}.${j+1} ${d[0]}`,k:`du:${a.id}:${j}`,a:''})));[['Three levels of report','levels',1],['Eight automatic checks','auto',4],['One paragraph, edited','edit',2]].forEach(q=>x.push({s:q[2],t:'Tool',n:q[0],k:q[1],a:''}));D.donors.forEach(d=>x.push({s:1,t:'Donor plan',n:'Record for '+dn(d.id),k:'who:'+d.id,a:'Gift officers'}));return x})(IDX);
-ixl=(f=>q=>{f(q);$$('#ixl [data-pop^="du:"]').forEach(b=>{b.dataset.du=b.dataset.pop.slice(3);b.removeAttribute('data-pop')})})(ixl);
+/* from the index, a duty opens in the popup, with its page one click away */
+const dup9=(a,j)=>pan(a,+j).replace(/\bar9\b/g,'ar9p').replace(/ id="p-[^"]*" role="region" aria-label="[^"]*"/,'').replace(/<label class="sl">[\s\S]*?<\/label>/,'');
+POP.du=k=>{const[a,j]=k.split(':'),q=DU.find(x=>x.a==a&&x.j==j);if(!q)return null;return[`${q.n} ${q.d[0]}`,`<div id="dup9" data-k="${a}:${j}">${dup9(a,j)}</div><div class="rb"><button class="bt" data-du="${a}:${j}">Go to this page</button></div>`]};
+/* a switch pressed inside that popup updates the popup as well as the page behind it */
+document.addEventListener('click',e=>{const b=e.target.closest('#dup9 button');if(!b||b.dataset.pop||b.dataset.du)return;const h=$('#dup9');if(!h||!h.dataset.k)return;const at=[...b.attributes].filter(x=>/^data-/.test(x.name)).map(x=>`[${x.name}="${x.value}"]`).join('');setTimeout(()=>{const w=$('#dup9');if(!w||!$('#mask').classList.contains('on'))return;const[a,j]=w.dataset.k.split(':');w.innerHTML=dup9(a,j);const f=at&&w.querySelector('button'+at);if(f)f.focus({preventScroll:true})},0)});
 document.addEventListener('change',e=>{if(e.target.id=='vas'){S.du.a1=1;draw()}});
 /* ---- v3.1: merged from v2.9, in plain words ---- */
 Object.assign(S,{wj:10});
