@@ -1,0 +1,16 @@
+{
+  "known_palette_pairs": {
+    "#192a40 / #fbfaf7": 13.91,
+    "#192a40 / #ffffff": 14.52,
+    "#175860 / #ffffff": 8.07,
+    "#175860 / #e3f0f1": 6.92,
+    "#46506a / #ffffff": 8.03,
+    "#46506a / #fbfaf7": 7.69,
+    "#7f1424 / #ffffff": 10.36,
+    "#a51c30 / #ffffff": 7.48,
+    "#ffffff / #175860": 8.07,
+    "#ffffff / #a51c30": 7.48
+  },
+  "minimum": 6.92,
+  "note": "Specified colors, not exhaustive computed WCAG or assistive technology certification."
+}

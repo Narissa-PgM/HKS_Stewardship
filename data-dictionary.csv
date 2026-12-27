@@ -1,0 +1,23 @@
+Entity,Field(s),Meaning / constraint
+funds,id,Unique fund identifier
+funds,donor,Foreign key to donors.id
+funds,purpose / kind,Scholarship professorship research program; endowed or expendable
+funds,market,Endowment market value not spendable; zero for expendable
+funds,carry / distribution / gifts,Opening spendable carry; authorized annual distribution; current expendable gifts
+funds,spend / reserved,Eligible recorded expenditure; commitments reserved and not counted as spend
+funds,gl_spend,Ledger expenditure for comparison; delta = GL minus report
+funds,agreement / agreement_ref,Verified or pending signed agreement status and synthetic proof ID
+funds,outcomes / outcome_ref,Aggregate supported unit count and synthetic evidence; no causal attribution
+funds,available (derived),Carry + distribution + gifts minus spend minus reserved
+donors,id / name / officer / preference / consent,Synthetic donor and contact preferences; consent must be confirmed for each purpose
+obligations,id / fund / donor,Unique obligation and foreign keys
+obligations,kind / due / owner / hours,Report/update type; ISO due date; responsible function and estimated effort
+obligations,content / finance / consent / editor / gift_officer,Boolean sample release attestations; all required plus fund gates
+obligations,status / crm_ref,Raw workflow history; computed gate independently; release updates simulated CRM only
+recognition,id / fund / donor / kind,Recognition project identity and type
+recognition,budget / forecast,Illustrative approved scenario budget and estimate; variance = forecast minus budget
+recognition,name_verified / consent / agreement / proof / facilities / finance,Required simulated authorization checks
+materials,id / fund / title / kind / owner / hours,Editorial artifact register
+materials,content / accuracy / tone / consent / approval,Five required checks plus fund controls
+history,month / demand / capacity,Synthetic monthly hours; OLS train first seven holdout last three
+sources,id / url / title / use / accessed,Published facts only and accessed date

@@ -1,0 +1,2063 @@
+{
+  "indexCount": 165,
+  "index": [
+    {
+      "s": 0,
+      "t": "Tool",
+      "n": "Which reports are ready",
+      "k": "list:ready",
+      "a": "Gift officers"
+    },
+    {
+      "s": 0,
+      "t": "Tool",
+      "n": "Why some reports wait",
+      "k": "list:wait",
+      "a": "Managing Director"
+    },
+    {
+      "s": 0,
+      "t": "Tool",
+      "n": "How many could run late",
+      "k": "risk",
+      "a": "Managing Director"
+    },
+    {
+      "s": 0,
+      "t": "Tool",
+      "n": "Step: finish the edit",
+      "k": "step:edit",
+      "a": "Communications"
+    },
+    {
+      "s": 0,
+      "t": "Tool",
+      "n": "Step: get the missing story and permission",
+      "k": "step:story",
+      "a": "Faculty and programs"
+    },
+    {
+      "s": 0,
+      "t": "Tool",
+      "n": "Step: settle a $2,500 ledger difference",
+      "k": "step:money",
+      "a": "Finance"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Donor impact report: Four people are here because of you",
+      "k": "piece:impact",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Thank-you letter: Eight students, one fall of service",
+      "k": "piece:thanks",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Case for support: A seat for the person already doing the work",
+      "k": "piece:case",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Alumni update: Subject line: What your gift did on a Tuesday night",
+      "k": "piece:alumni",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Event remarks: One minute at the podium",
+      "k": "piece:event",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Proposal: Five more students, in the offices that need them",
+      "k": "piece:prop",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Campaign material: What $14,000 opens",
+      "k": "piece:camp",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Faculty language made plain",
+      "k": "plain",
+      "a": "Faculty and programs"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Ask for a story",
+      "k": "mail:0",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Check plain words with a professor",
+      "k": "mail:1",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Ask a student for permission",
+      "k": "mail:2",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Settle a ledger difference",
+      "k": "mail:3",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Confirm a gift agreement",
+      "k": "mail:4",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: A fund that promised too much",
+      "k": "mail:5",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: One draft, three readers",
+      "k": "mail:6",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Send an annual report",
+      "k": "mail:7",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Say sorry for a late report",
+      "k": "mail:8",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Hand a report to the gift officer",
+      "k": "mail:9",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Thank someone for a gift",
+      "k": "mail:10",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Ask before showing a name",
+      "k": "mail:11",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Choose a design",
+      "k": "mail:12",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Ask a vendor for a quote",
+      "k": "mail:13",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Ask what the donor thought",
+      "k": "mail:14",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Invite alumni to a conversation",
+      "k": "mail:15",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Monday note to the Managing Director",
+      "k": "mail:16",
+      "a": "Communications"
+    },
+    {
+      "s": 2,
+      "t": "Writing",
+      "n": "Email: Look back at the quarter",
+      "k": "mail:17",
+      "a": "Communications"
+    },
+    {
+      "s": 1,
+      "t": "Tool",
+      "n": "Goal: Reports on time",
+      "k": "goal:0",
+      "a": "Managing Director"
+    },
+    {
+      "s": 1,
+      "t": "Tool",
+      "n": "Goal: Sent with all five checks",
+      "k": "goal:1",
+      "a": "Managing Director"
+    },
+    {
+      "s": 1,
+      "t": "Tool",
+      "n": "Goal: Funds with no open question",
+      "k": "goal:2",
+      "a": "Managing Director"
+    },
+    {
+      "s": 1,
+      "t": "Tool",
+      "n": "Goal: Reports sent or ready",
+      "k": "goal:3",
+      "a": "Managing Director"
+    },
+    {
+      "s": 2,
+      "t": "Tool",
+      "n": "Goal: Facts with a record",
+      "k": "goal:4",
+      "a": "Managing Director"
+    },
+    {
+      "s": 2,
+      "t": "Tool",
+      "n": "Goal: Donors who told us what they thought",
+      "k": "goal:5",
+      "a": "Managing Director"
+    },
+    {
+      "s": 3,
+      "t": "Tool",
+      "n": "Goal: Recognition cleared before it is made",
+      "k": "goal:6",
+      "a": "Managing Director"
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "Goal: Hours to do the work",
+      "k": "goal:7",
+      "a": "Managing Director"
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "Goal: First 90 days, tasks done",
+      "k": "goal:8",
+      "a": "Managing Director"
+    },
+    {
+      "s": 4,
+      "t": "Report",
+      "n": "Today’s list · daily",
+      "k": "rep:0",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Report",
+      "n": "My donors today · daily",
+      "k": "rep:1",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Report",
+      "n": "The next 30 days · weekly",
+      "k": "rep:2",
+      "a": "Managing Director"
+    },
+    {
+      "s": 2,
+      "t": "Report",
+      "n": "Drafts to edit · weekly",
+      "k": "rep:3",
+      "a": "Communications"
+    },
+    {
+      "s": 1,
+      "t": "Report",
+      "n": "Funds and the ledger · monthly",
+      "k": "rep:4",
+      "a": "Finance"
+    },
+    {
+      "s": 2,
+      "t": "Report",
+      "n": "Stories we need · monthly",
+      "k": "rep:5",
+      "a": "Faculty and programs"
+    },
+    {
+      "s": 4,
+      "t": "Report",
+      "n": "Hours and workload · monthly",
+      "k": "rep:6",
+      "a": "Managing Director"
+    },
+    {
+      "s": 3,
+      "t": "Report",
+      "n": "Recognition and budget · quarterly",
+      "k": "rep:7",
+      "a": "Managing Director"
+    },
+    {
+      "s": 1,
+      "t": "Report",
+      "n": "Donor plan review · quarterly",
+      "k": "rep:8",
+      "a": "Gift officers"
+    },
+    {
+      "s": 0,
+      "t": "Report",
+      "n": "How well are we doing? · quarterly",
+      "k": "rep:9",
+      "a": "School leaders"
+    },
+    {
+      "s": 2,
+      "t": "Report",
+      "n": "The year in stewardship · yearly",
+      "k": "rep:10",
+      "a": "School leaders"
+    },
+    {
+      "s": 4,
+      "t": "Report",
+      "n": "Shared calendar · yearly",
+      "k": "rep:11",
+      "a": "School leaders"
+    },
+    {
+      "s": 1,
+      "t": "Procedure",
+      "n": "Annual fund report",
+      "k": "sop:0",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Procedure",
+      "n": "Story request to faculty and programs",
+      "k": "sop:1",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Procedure",
+      "n": "Thank-you letter for a senior signer",
+      "k": "sop:2",
+      "a": ""
+    },
+    {
+      "s": 3,
+      "t": "Procedure",
+      "n": "Recognition request",
+      "k": "sop:3",
+      "a": ""
+    },
+    {
+      "s": 3,
+      "t": "Procedure",
+      "n": "Honor a request for privacy",
+      "k": "sop:4",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Procedure",
+      "n": "Correcting a mistake in a sent report",
+      "k": "sop:5",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Procedure",
+      "n": "Matching funds to the ledger",
+      "k": "sop:6",
+      "a": "Finance"
+    },
+    {
+      "s": 4,
+      "t": "Procedure",
+      "n": "Fiscal-year close",
+      "k": "sop:7",
+      "a": ""
+    },
+    {
+      "s": 0,
+      "t": "Tool",
+      "n": "Intro video, 1:20",
+      "k": "intro",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "All 12 sample reports",
+      "k": "reps",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "Who does what (RACI)",
+      "k": "raci",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "96 situations",
+      "k": "s96",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "AI and automation",
+      "k": "ai",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "Who sees what",
+      "k": "acc",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "Data dictionary",
+      "k": "dict",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Tool",
+      "n": "Donor log",
+      "k": "log",
+      "a": ""
+    },
+    {
+      "s": 3,
+      "t": "Tool",
+      "n": "Budget and vendors",
+      "k": "budget",
+      "a": "Managing Director"
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "Workload forecast",
+      "k": "load",
+      "a": "Managing Director"
+    },
+    {
+      "s": 5,
+      "t": "Tool",
+      "n": "Nine goals to agree",
+      "k": "goals",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "Plan the hours",
+      "k": "cap",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "Which weeks are busiest",
+      "k": "weeks",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Tool",
+      "n": "Every fact and its record",
+      "k": "evid",
+      "a": ""
+    },
+    {
+      "s": 5,
+      "t": "Tool",
+      "n": "After day 90: April to December",
+      "k": "year",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Tool",
+      "n": "Seven signals across 24 reports",
+      "k": "signals",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Tool",
+      "n": "18 sample emails",
+      "k": "emails",
+      "a": ""
+    },
+    {
+      "s": 0,
+      "t": "Tool",
+      "n": "One donor, several Schools",
+      "k": "one",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Tool",
+      "n": "One report, four tones",
+      "k": "voices",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Public Service Scholarship Fund",
+      "k": "fund:F01",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Public Policy Research Fund",
+      "k": "fund:F02",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Professorship in Public Leadership",
+      "k": "fund:F03",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Need-Based Aid Fund",
+      "k": "fund:F04",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Public Service Fellowship Fund",
+      "k": "fund:F05",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Policy Field Research Fund",
+      "k": "fund:F06",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Student Fellowship Fund",
+      "k": "fund:F07",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Public Leadership Training Fund",
+      "k": "fund:F08",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Research Translation Fund",
+      "k": "fund:F09",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Faculty Research Professorship",
+      "k": "fund:F10",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Student Financial Aid Fund",
+      "k": "fund:F11",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Fund",
+      "n": "Public Sector Education Fund",
+      "k": "fund:F12",
+      "a": "Finance"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 01",
+      "k": "plan:D01",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 02",
+      "k": "plan:D02",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 03",
+      "k": "plan:D03",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 04",
+      "k": "plan:D04",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 05",
+      "k": "plan:D05",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 06",
+      "k": "plan:D06",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 07",
+      "k": "plan:D07",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 08",
+      "k": "plan:D08",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 09",
+      "k": "plan:D09",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 10",
+      "k": "plan:D10",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 11",
+      "k": "plan:D11",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Plan for Donor 12",
+      "k": "plan:D12",
+      "a": "Gift officers"
+    },
+    {
+      "s": 3,
+      "t": "Recognition",
+      "n": "Honor roll, Donor 01",
+      "k": "rec:R01",
+      "a": "Gift officers"
+    },
+    {
+      "s": 3,
+      "t": "Recognition",
+      "n": "Named space, Donor 02",
+      "k": "rec:R02",
+      "a": "Gift officers"
+    },
+    {
+      "s": 3,
+      "t": "Recognition",
+      "n": "Plaque, Donor 03",
+      "k": "rec:R03",
+      "a": "Gift officers"
+    },
+    {
+      "s": 3,
+      "t": "Recognition",
+      "n": "Donor wall, Donor 04",
+      "k": "rec:R04",
+      "a": "Gift officers"
+    },
+    {
+      "s": 3,
+      "t": "Recognition",
+      "n": "Event recognition, Donor 05",
+      "k": "rec:R05",
+      "a": "Gift officers"
+    },
+    {
+      "s": 3,
+      "t": "Recognition",
+      "n": "Honor roll, Donor 06",
+      "k": "rec:R06",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Situation",
+      "n": "A report will miss its promised date",
+      "k": "sit:0-1-0",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Situation",
+      "n": "A number does not match the ledger",
+      "k": "sit:1-1-0",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Situation",
+      "n": "A gift agreement is unclear",
+      "k": "sit:2-1-0",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Situation",
+      "n": "A story has not arrived",
+      "k": "sit:3-1-0",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Situation",
+      "n": "A student does not want to be named",
+      "k": "sit:4-1-0",
+      "a": ""
+    },
+    {
+      "s": 3,
+      "t": "Situation",
+      "n": "A name is misspelled",
+      "k": "sit:5-1-0",
+      "a": ""
+    },
+    {
+      "s": 3,
+      "t": "Situation",
+      "n": "A donor asks for privacy",
+      "k": "sit:6-1-0",
+      "a": ""
+    },
+    {
+      "s": 3,
+      "t": "Situation",
+      "n": "Recognition costs more than planned",
+      "k": "sit:7-1-0",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Situation",
+      "n": "A fund did not spend what it could",
+      "k": "sit:8-1-0",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Situation",
+      "n": "Too much work for the hours we have",
+      "k": "sit:9-1-0",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Situation",
+      "n": "Two offices write to the same donor",
+      "k": "sit:10-1-0",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Situation",
+      "n": "A donor is unhappy",
+      "k": "sit:11-1-0",
+      "a": ""
+    },
+    {
+      "s": 3,
+      "t": "Decision",
+      "n": "Which design for the named space?",
+      "k": "dec:0",
+      "a": "Managing Director"
+    },
+    {
+      "s": 4,
+      "t": "Decision",
+      "n": "How do we close the January gap?",
+      "k": "dec:1",
+      "a": "Managing Director"
+    },
+    {
+      "s": 5,
+      "t": "Decision",
+      "n": "What do we promise for next year?",
+      "k": "dec:2",
+      "a": "Managing Director"
+    },
+    {
+      "s": 5,
+      "t": "Tool",
+      "n": "Day 10: send what is late",
+      "k": "ninety:0",
+      "a": ""
+    },
+    {
+      "s": 5,
+      "t": "Tool",
+      "n": "Day 30: listen",
+      "k": "ninety:1",
+      "a": ""
+    },
+    {
+      "s": 5,
+      "t": "Tool",
+      "n": "Day 45: share templates",
+      "k": "ninety:2",
+      "a": ""
+    },
+    {
+      "s": 5,
+      "t": "Tool",
+      "n": "Day 60: try it",
+      "k": "ninety:3",
+      "a": ""
+    },
+    {
+      "s": 5,
+      "t": "Tool",
+      "n": "Day 90: make it steady",
+      "k": "ninety:4",
+      "a": ""
+    },
+    {
+      "s": 5,
+      "t": "Tool",
+      "n": "Sources and sample data",
+      "k": "src",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Duty",
+      "n": "1.1 Develop and carry out stewardship plans for significant, complex donors, with gift officers",
+      "k": "du:a1:0",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Duty",
+      "n": "1.2 Manage reporting for endowed and expendable funds",
+      "k": "du:a1:1",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Duty",
+      "n": "1.3 Gather and shape content from faculty, students, staff and program leaders",
+      "k": "du:a1:2",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Duty",
+      "n": "1.4 Coordinate with finance, financial aid and program areas on accurate, timely reports",
+      "k": "du:a1:3",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Duty",
+      "n": "1.5 Draft and edit impact reports, acknowledgment letters and correspondence",
+      "k": "du:a1:4",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Duty",
+      "n": "1.6 Track stewardship activities and communications in a database",
+      "k": "du:a1:5",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Duty",
+      "n": "2.1 Write and edit donor and alumni communications that show impact",
+      "k": "du:a2:0",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Duty",
+      "n": "2.2 Contribute to proposals, cases for support, campaign and event materials",
+      "k": "du:a2:1",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Duty",
+      "n": "2.3 Work with experts to turn complex information into clear content",
+      "k": "du:a2:2",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Duty",
+      "n": "2.4 Review for accuracy, tone, consistency and editorial standards",
+      "k": "du:a2:3",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Duty",
+      "n": "2.5 Coordinate reviews and approvals",
+      "k": "du:a2:4",
+      "a": ""
+    },
+    {
+      "s": 3,
+      "t": "Duty",
+      "n": "3.1 Manage recognition projects that match donor wishes and agreements",
+      "k": "du:a3:0",
+      "a": ""
+    },
+    {
+      "s": 3,
+      "t": "Duty",
+      "n": "3.2 Develop and maintain honor rolls, donor walls, plaques and named spaces",
+      "k": "du:a3:1",
+      "a": ""
+    },
+    {
+      "s": 3,
+      "t": "Duty",
+      "n": "3.3 Partner with gift officers on outreach and recognition requests",
+      "k": "du:a3:2",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Duty",
+      "n": "4.1 Develop and maintain program systems, processes and materials",
+      "k": "du:a4:0",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Duty",
+      "n": "4.2 Monitor timelines, budgets and expenses, with finance",
+      "k": "du:a4:1",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Duty",
+      "n": "4.3 Work with vendors on recognition items and materials",
+      "k": "du:a4:2",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Duty",
+      "n": "4.4 Identify better practices, workflows and donor experience",
+      "k": "du:a4:3",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Duty",
+      "n": "4.5 Perform other related duties as assigned",
+      "k": "du:a4:4",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Tool",
+      "n": "Three levels of report",
+      "k": "levels",
+      "a": ""
+    },
+    {
+      "s": 4,
+      "t": "Tool",
+      "n": "Eight automatic checks",
+      "k": "auto",
+      "a": ""
+    },
+    {
+      "s": 2,
+      "t": "Tool",
+      "n": "One paragraph, edited",
+      "k": "edit",
+      "a": ""
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 01",
+      "k": "who:D01",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 02",
+      "k": "who:D02",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 03",
+      "k": "who:D03",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 04",
+      "k": "who:D04",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 05",
+      "k": "who:D05",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 06",
+      "k": "who:D06",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 07",
+      "k": "who:D07",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 08",
+      "k": "who:D08",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 09",
+      "k": "who:D09",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 10",
+      "k": "who:D10",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 11",
+      "k": "who:D11",
+      "a": "Gift officers"
+    },
+    {
+      "s": 1,
+      "t": "Donor plan",
+      "n": "Record for Donor 12",
+      "k": "who:D12",
+      "a": "Gift officers"
+    }
+  ],
+  "popups": {
+    "attempted": 362,
+    "failed": [],
+    "warnings": [],
+    "routes": [
+      "acc",
+      "ai",
+      "auto",
+      "budget",
+      "cap",
+      "case:O011",
+      "case:O012",
+      "case:O021",
+      "case:O022",
+      "case:O031",
+      "case:O032",
+      "case:O041",
+      "case:O042",
+      "case:O051",
+      "case:O052",
+      "case:O061",
+      "case:O062",
+      "case:O071",
+      "case:O072",
+      "case:O081",
+      "case:O082",
+      "case:O091",
+      "case:O092",
+      "case:O101",
+      "case:O102",
+      "case:O111",
+      "case:O112",
+      "case:O121",
+      "case:O122",
+      "cmail:O011",
+      "cmail:O012",
+      "cmail:O021",
+      "cmail:O022",
+      "cmail:O031",
+      "cmail:O032",
+      "cmail:O041",
+      "cmail:O042",
+      "cmail:O051",
+      "cmail:O052",
+      "cmail:O061",
+      "cmail:O062",
+      "cmail:O071",
+      "cmail:O072",
+      "cmail:O081",
+      "cmail:O082",
+      "cmail:O091",
+      "cmail:O092",
+      "cmail:O101",
+      "cmail:O102",
+      "cmail:O111",
+      "cmail:O112",
+      "cmail:O121",
+      "cmail:O122",
+      "cover",
+      "dec:0",
+      "dec:1",
+      "dec:2",
+      "dict",
+      "du:a1:0",
+      "du:a1:1",
+      "du:a1:2",
+      "du:a1:3",
+      "du:a1:4",
+      "du:a1:5",
+      "du:a2:0",
+      "du:a2:1",
+      "du:a2:2",
+      "du:a2:3",
+      "du:a2:4",
+      "du:a3:0",
+      "du:a3:1",
+      "du:a3:2",
+      "du:a4:0",
+      "du:a4:1",
+      "du:a4:2",
+      "du:a4:3",
+      "du:a4:4",
+      "edit",
+      "emails",
+      "evid",
+      "fund:F01",
+      "fund:F02",
+      "fund:F03",
+      "fund:F04",
+      "fund:F05",
+      "fund:F06",
+      "fund:F07",
+      "fund:F08",
+      "fund:F09",
+      "fund:F10",
+      "fund:F11",
+      "fund:F12",
+      "funds",
+      "goal:0",
+      "goal:1",
+      "goal:2",
+      "goal:3",
+      "goal:4",
+      "goal:5",
+      "goal:6",
+      "goal:7",
+      "goal:8",
+      "goals",
+      "hold:consent",
+      "hold:content",
+      "hold:editor",
+      "hold:finance",
+      "hold:gift_officer",
+      "index",
+      "intro",
+      "levels",
+      "list:all",
+      "list:over",
+      "list:ready",
+      "list:wait",
+      "load",
+      "log",
+      "mail:0",
+      "mail:1",
+      "mail:10",
+      "mail:11",
+      "mail:12",
+      "mail:13",
+      "mail:14",
+      "mail:15",
+      "mail:16",
+      "mail:17",
+      "mail:2",
+      "mail:3",
+      "mail:4",
+      "mail:5",
+      "mail:6",
+      "mail:7",
+      "mail:8",
+      "mail:9",
+      "mon:0",
+      "mon:1",
+      "mon:10",
+      "mon:11",
+      "mon:2",
+      "mon:3",
+      "mon:4",
+      "mon:5",
+      "mon:6",
+      "mon:7",
+      "mon:8",
+      "mon:9",
+      "ninety:0",
+      "ninety:1",
+      "ninety:2",
+      "ninety:3",
+      "ninety:4",
+      "one",
+      "piece:alumni",
+      "piece:camp",
+      "piece:case",
+      "piece:event",
+      "piece:impact",
+      "piece:prop",
+      "piece:thanks",
+      "plain",
+      "plan:D01",
+      "plan:D02",
+      "plan:D03",
+      "plan:D04",
+      "plan:D05",
+      "plan:D06",
+      "plan:D07",
+      "plan:D08",
+      "plan:D09",
+      "plan:D10",
+      "plan:D11",
+      "plan:D12",
+      "purp:Professorship",
+      "purp:Program",
+      "purp:Research",
+      "purp:Scholarship",
+      "raci",
+      "rec:R01",
+      "rec:R02",
+      "rec:R03",
+      "rec:R04",
+      "rec:R05",
+      "rec:R06",
+      "recs",
+      "rep:0",
+      "rep:1",
+      "rep:10",
+      "rep:11",
+      "rep:2",
+      "rep:3",
+      "rep:4",
+      "rep:5",
+      "rep:6",
+      "rep:7",
+      "rep:8",
+      "rep:9",
+      "reps",
+      "risk",
+      "s96",
+      "signal:0",
+      "signal:1",
+      "signal:2",
+      "signal:3",
+      "signal:4",
+      "signal:5",
+      "signal:6",
+      "signals",
+      "sit:0-0-0",
+      "sit:0-0-1",
+      "sit:0-1-0",
+      "sit:0-1-1",
+      "sit:0-2-0",
+      "sit:0-2-1",
+      "sit:0-3-0",
+      "sit:0-3-1",
+      "sit:1-0-0",
+      "sit:1-0-1",
+      "sit:1-1-0",
+      "sit:1-1-1",
+      "sit:1-2-0",
+      "sit:1-2-1",
+      "sit:1-3-0",
+      "sit:1-3-1",
+      "sit:10-0-0",
+      "sit:10-0-1",
+      "sit:10-1-0",
+      "sit:10-1-1",
+      "sit:10-2-0",
+      "sit:10-2-1",
+      "sit:10-3-0",
+      "sit:10-3-1",
+      "sit:11-0-0",
+      "sit:11-0-1",
+      "sit:11-1-0",
+      "sit:11-1-1",
+      "sit:11-2-0",
+      "sit:11-2-1",
+      "sit:11-3-0",
+      "sit:11-3-1",
+      "sit:2-0-0",
+      "sit:2-0-1",
+      "sit:2-1-0",
+      "sit:2-1-1",
+      "sit:2-2-0",
+      "sit:2-2-1",
+      "sit:2-3-0",
+      "sit:2-3-1",
+      "sit:3-0-0",
+      "sit:3-0-1",
+      "sit:3-1-0",
+      "sit:3-1-1",
+      "sit:3-2-0",
+      "sit:3-2-1",
+      "sit:3-3-0",
+      "sit:3-3-1",
+      "sit:4-0-0",
+      "sit:4-0-1",
+      "sit:4-1-0",
+      "sit:4-1-1",
+      "sit:4-2-0",
+      "sit:4-2-1",
+      "sit:4-3-0",
+      "sit:4-3-1",
+      "sit:5-0-0",
+      "sit:5-0-1",
+      "sit:5-1-0",
+      "sit:5-1-1",
+      "sit:5-2-0",
+      "sit:5-2-1",
+      "sit:5-3-0",
+      "sit:5-3-1",
+      "sit:6-0-0",
+      "sit:6-0-1",
+      "sit:6-1-0",
+      "sit:6-1-1",
+      "sit:6-2-0",
+      "sit:6-2-1",
+      "sit:6-3-0",
+      "sit:6-3-1",
+      "sit:7-0-0",
+      "sit:7-0-1",
+      "sit:7-1-0",
+      "sit:7-1-1",
+      "sit:7-2-0",
+      "sit:7-2-1",
+      "sit:7-3-0",
+      "sit:7-3-1",
+      "sit:8-0-0",
+      "sit:8-0-1",
+      "sit:8-1-0",
+      "sit:8-1-1",
+      "sit:8-2-0",
+      "sit:8-2-1",
+      "sit:8-3-0",
+      "sit:8-3-1",
+      "sit:9-0-0",
+      "sit:9-0-1",
+      "sit:9-1-0",
+      "sit:9-1-1",
+      "sit:9-2-0",
+      "sit:9-2-1",
+      "sit:9-3-0",
+      "sit:9-3-1",
+      "smart:a1",
+      "smart:a2",
+      "smart:a3",
+      "smart:a4",
+      "sop:0",
+      "sop:1",
+      "sop:2",
+      "sop:3",
+      "sop:4",
+      "sop:5",
+      "sop:6",
+      "sop:7",
+      "sops",
+      "src",
+      "stage:0",
+      "stage:1",
+      "stage:2",
+      "stage:3",
+      "stage:4",
+      "stage:5",
+      "stage:6",
+      "step:edit",
+      "step:money",
+      "step:story",
+      "swot:a1",
+      "swot:a2",
+      "swot:a3",
+      "swot:a4",
+      "ver:a1",
+      "ver:a2",
+      "ver:a3",
+      "ver:a4",
+      "voices",
+      "week:0",
+      "week:1",
+      "week:11",
+      "week:2",
+      "week:3",
+      "week:4",
+      "week:5",
+      "week:6",
+      "week:7",
+      "week:8",
+      "week:9",
+      "weeks",
+      "who:D01",
+      "who:D02",
+      "who:D03",
+      "who:D04",
+      "who:D05",
+      "who:D06",
+      "who:D07",
+      "who:D08",
+      "who:D09",
+      "who:D10",
+      "who:D11",
+      "who:D12",
+      "year"
+    ]
+  },
+  "baseline": {
+    "sent": 3,
+    "ready": 9,
+    "wait": 12,
+    "late": 2,
+    "over": 2,
+    "available": 169000,
+    "rb": 17250,
+    "rf": 18205,
+    "goal": [
+      [
+        "Reports on time",
+        0,
+        2,
+        0
+      ],
+      [
+        "Sent with all five checks",
+        3,
+        3,
+        100
+      ],
+      [
+        "Funds with no open question",
+        9,
+        12,
+        75
+      ],
+      [
+        "Reports sent or ready",
+        12,
+        24,
+        50
+      ],
+      [
+        "Facts with a record",
+        26,
+        26,
+        100
+      ],
+      [
+        "Donors who told us what they thought",
+        1,
+        3,
+        33
+      ],
+      [
+        "Recognition cleared before it is made",
+        2,
+        6,
+        33
+      ],
+      [
+        "Hours to do the work",
+        116,
+        132,
+        88
+      ],
+      [
+        "First 90 days, tasks done",
+        0,
+        16,
+        0
+      ]
+    ],
+    "pace": [
+      {
+        "k": "base",
+        "n": "Usual pace",
+        "a": 3.626,
+        "b": 1.4835,
+        "lo": 0,
+        "hi": 3,
+        "z": 4.681
+      },
+      {
+        "k": "slow",
+        "n": "Slow holidays",
+        "a": 5.105,
+        "b": 1.938,
+        "lo": 0,
+        "hi": 3,
+        "z": 4.7835
+      },
+      {
+        "k": "help",
+        "n": "Extra help",
+        "a": 2.65,
+        "b": 1.2155,
+        "lo": 0,
+        "hi": 3,
+        "z": 4.529
+      }
+    ],
+    "validation": null,
+    "vCounts": [
+      {
+        "v": 24,
+        "o": 0,
+        "p": 0,
+        "n": 0
+      },
+      {
+        "v": 14,
+        "o": 10,
+        "p": 0,
+        "n": 0
+      },
+      {
+        "v": 20,
+        "o": 4,
+        "p": 0,
+        "n": 0
+      },
+      {
+        "v": 18,
+        "o": 6,
+        "p": 0,
+        "n": 0
+      },
+      {
+        "v": 20,
+        "o": 4,
+        "p": 0,
+        "n": 0
+      },
+      {
+        "v": 20,
+        "o": 4,
+        "p": 0,
+        "n": 0
+      },
+      {
+        "v": 3,
+        "o": 2,
+        "p": 19,
+        "n": 0
+      }
+    ],
+    "goalSpecs": [
+      {
+        "n": "Reports on time",
+        "t": 95,
+        "d": "June 30, 2027",
+        "o": "Associate Director and gift officers",
+        "amber": 80.75
+      },
+      {
+        "n": "Sent with all five checks",
+        "t": 100,
+        "d": "March 31, 2027",
+        "o": "Editor, finance and gift officer",
+        "amber": 85
+      },
+      {
+        "n": "Funds with no open question",
+        "t": 100,
+        "d": "March 31, 2027",
+        "o": "Finance and gift officers",
+        "amber": 85
+      },
+      {
+        "n": "Reports sent or ready",
+        "t": 90,
+        "d": "March 15, 2027",
+        "o": "Associate Director",
+        "amber": 76.5
+      },
+      {
+        "n": "Facts with a record",
+        "t": 100,
+        "d": "February 15, 2027",
+        "o": "Communications and program offices",
+        "amber": 85
+      },
+      {
+        "n": "Donors who told us what they thought",
+        "t": 80,
+        "d": "June 30, 2027",
+        "o": "Gift officers",
+        "amber": 68
+      },
+      {
+        "n": "Recognition cleared before it is made",
+        "t": 100,
+        "d": "February 28, 2027",
+        "o": "Gift officers and facilities",
+        "amber": 85
+      },
+      {
+        "n": "Hours to do the work",
+        "t": 100,
+        "d": "January 31, 2027",
+        "o": "Managing Director",
+        "amber": 85
+      },
+      {
+        "n": "First 90 days, tasks done",
+        "t": 100,
+        "d": "April 3, 2027",
+        "o": "Associate Director",
+        "amber": 85
+      }
+    ],
+    "mail": [
+      {
+        "s": 0,
+        "t": "Ask for a story",
+        "f": "Associate Director",
+        "to": "Financial aid office",
+        "o": "O041",
+        "sj": "Ten minutes for the Need-Based Aid Fund report?",
+        "b": "Hello [Name],\n\nThree students were able to enroll this year because of the Need-Based Aid Fund, and their donor is waiting to hear about it. I have the figures from finance. What I am missing is the part only you can tell.\n\nCould you help me with three short questions?\n1. Is three still the right number of students?\n2. What did the aid make possible for one of them?\n3. Is there anything I should leave out?\n\nA ten-minute call is just as good as writing. I will do the drafting and send it back to you before anyone else sees it. The report is due on **January 3**, so **December 30** would be a great help.\n\nThank you. I know this is a busy week.\n\n[Associate Director]",
+        "c": "Any student story comes with written permission"
+      },
+      {
+        "s": 0,
+        "t": "Check plain words with a professor",
+        "f": "Associate Director",
+        "to": "Faculty member",
+        "sj": "Have I kept your research accurate?",
+        "b": "Dear Professor [Name],\n\nThank you for letting us share your study with the donors who support it. I have tried to put it into words a friend outside the field would enjoy, and I would like to be sure nothing was lost on the way.\n\nWould you look at the short paragraph below and tell me two things? Is anything wrong, and does anything sound more certain than it is?\n\nIf a sentence makes you wince, please cross it out. I would much rather lose a good line than overstate your work.\n\nI will use only the version you approve.\n\nWith thanks,\n[Associate Director]",
+        "c": "The professor approves the final wording"
+      },
+      {
+        "s": 0,
+        "t": "Ask a student for permission",
+        "f": "Associate Director",
+        "to": "Student, through the program office",
+        "sj": "May we tell a little of your story?",
+        "b": "Dear [Name],\n\nThe people who support your program would love to know who they are helping. Would you be willing to share a few words about what brought you here?\n\nIt is completely up to you. Saying no will not change your aid, your place in the program or how anyone here treats you.\n\nIf you say yes, you will see every word before it is used. You can stay anonymous, change your mind, or tell us exactly where it may appear. A letter to one donor is different from a website, and I would ask you again before using it anywhere else.\n\nWould you like to talk first? I am happy to call.\n\nWarmly,\n[Associate Director]",
+        "c": "A clear yes in writing, kept with the story"
+      },
+      {
+        "s": 1,
+        "t": "Settle a ledger difference",
+        "f": "Associate Director",
+        "to": "Finance partner",
+        "fd": "F06",
+        "sj": "Help with a $2,500 difference, by January 12",
+        "b": "Hello [Name],\n\nI am holding two reports for the Policy Field Research Fund because two numbers do not agree. The draft says **$43,000** was spent. The ledger says **$45,500**.\n\nCould you help me find the $2,500? I would like to know which entry it is, whether it belongs to this fund and this year, and which figure to use.\n\nThe first report is due on **January 13**. If you can answer by **January 12**, the donor will hear from us on time. If you need longer, just tell me, and I will let the gift officer know today.\n\nThank you for catching these things with me.\n\n[Associate Director]",
+        "c": "The report uses only the figure finance confirms"
+      },
+      {
+        "s": 1,
+        "t": "Confirm a gift agreement",
+        "f": "Associate Director",
+        "to": "Gift officer 1",
+        "fd": "F07",
+        "sj": "One signature to find before January 20",
+        "b": "Hello [Name],\n\nI am getting the Student Fellowship Fund report ready, and I cannot find the signed agreement. Before I write to the donor about how the gift was used, I want to be sure we are reading the same words they signed.\n\nDo you have a copy, or know who does? I am looking for three things: what the gift is for, what we promised to send, and whether there is anything they asked us to keep private.\n\nThe report is due on **January 20**. I will hold it until we have the agreement in hand.\n\nIf it would help, I can sit with you for fifteen minutes and we can look together.\n\n[Associate Director]",
+        "c": "Nothing about the terms is guessed"
+      },
+      {
+        "s": 1,
+        "t": "A fund that promised too much",
+        "f": "Associate Director",
+        "to": "Finance and the Managing Director",
+        "fd": "F08",
+        "sj": "Decision needed on the Public Leadership Training Fund",
+        "b": "Hello both,\n\nThe Public Leadership Training Fund has promised **$5,000 more** than it has. I would like to settle this before the donor report due on **January 28**.\n\nThere are two likely answers. Either a commitment was entered twice, and finance can correct it, or the shortfall is real and we need to choose what gives way.\n\nI suggest we check for a double entry first. If the shortfall is real, my advice is to move one spring commitment to next year rather than send the donor a report we would have to explain later.\n\nCould we take ten minutes at Monday’s meeting?\n\n[Associate Director]",
+        "c": "No new promises on this fund until it is settled"
+      },
+      {
+        "s": 1,
+        "t": "One draft, three readers",
+        "f": "Associate Director",
+        "to": "Communications, finance and Gift officer 2",
+        "o": "O051",
+        "sj": "One last read of the fellowship report, by December 30",
+        "b": "Hello everyone,\n\nThe Public Service Fellowship report is nearly there. It tells the story of eight students and one very patient housing office, and it only needs an editor’s eye.\n\nCould each of you look at your part of the same draft?\nCommunications: is it warm, clear and correct?\nFinance: is **$72,000** still the right figure?\nGift officer: does it sound right for this donor?\n\nPlease comment on this one copy, so we do not end up with three versions. I will put the changes together and send it back for a last look.\n\nYour comments by **December 30** will let it go out by **January 7**. Thank you all.\n\n[Associate Director]",
+        "c": "All five checks recorded on the same version"
+      },
+      {
+        "s": 2,
+        "t": "Send an annual report",
+        "f": "Gift officer 1",
+        "to": "Donor 01",
+        "o": "O011",
+        "sj": "Four people I would like you to meet",
+        "b": "Dear [Name],\n\nOne of them answered emergency calls for six years. She is here now, learning how a county can send the right kind of help, and she is one of four students your fund supports this year.\n\nYour report is enclosed, printed the way you like it. It shows where the money went: **$108,000** for the four students so far, and **$36,000** set aside for their spring awards.\n\nBut I hope you will read the first page first.\n\nI would love to know what stayed with you. May I call you next week?\n\nWith gratitude,\n[Gift officer]",
+        "c": "All checks done, and the signer has said yes"
+      },
+      {
+        "s": 2,
+        "t": "Say sorry for a late report",
+        "f": "Gift officer 1",
+        "to": "A donor whose report is late",
+        "sj": "I owe you a report, and an apology",
+        "b": "Dear [Name],\n\nWe told you that your report would arrive by **[date]**, and it did not. I am sorry. You kept your promise to our students, and you should be able to count on ours to you.\n\nWe are checking one last detail, because I would rather send you something late than something wrong. You will have the report by **[new date]**, and I will call you that day to be sure it arrived.\n\nIf you would like to talk before then, my number is below.\n\nThank you for your patience, and for everything your gift is doing.\n\nSincerely,\n[Gift officer]",
+        "c": "Give a new date only when it is certain"
+      },
+      {
+        "s": 2,
+        "t": "Hand a report to the gift officer",
+        "f": "Associate Director",
+        "to": "Gift officer 2",
+        "o": "O021",
+        "sj": "Ready to go: the Public Policy Research report",
+        "b": "Hello [Name],\n\nGood news. The Public Policy Research report has passed all five checks and is yours to send.\n\nIt was due on **December 24**, so a short note from you today would mean a lot. This donor prefers a private email, and I have kept the draft to one page.\n\nWould you read it once with the donor in mind? You know them, and I do not want us to miss something they told you.\n\nOnce it goes, I will record the date and remind you to ask what they thought.\n\nThank you.\n\n[Associate Director]",
+        "c": "The gift officer chooses the moment and adds a line of their own"
+      },
+      {
+        "s": 2,
+        "t": "Thank someone for a gift",
+        "f": "Gift officer 2",
+        "to": "Donor 05",
+        "fd": "F05",
+        "sj": "Thank you, from eight offices",
+        "b": "Dear [Name],\n\nThank you for your gift to the Public Service Fellowship Fund.\n\nThis fall, eight students used it to work in public offices that could not have paid them. One helped a town write its first plan for summer heat. Another rewrote a housing form that had been turning families away.\n\nYou will hear from us again when the year is done, with the stories and the figures. Until then, please tell me how you like to be in touch, and whether you would like your gift to stay private.\n\nYour tax receipt will come separately from the University.\n\nWith real thanks,\n[Gift officer]",
+        "c": "The gift is recorded before the letter goes"
+      },
+      {
+        "s": 3,
+        "t": "Ask before showing a name",
+        "f": "Gift officer 3",
+        "to": "Donor 03",
+        "r": "R03",
+        "sj": "How would you like to be thanked?",
+        "b": "Dear [Name],\n\nWe would like to thank you with a small plaque, and I want to ask before we do anything at all.\n\nSome people enjoy seeing their name on a wall. Others would rather we did not. Both are perfectly good answers.\n\nIf you say yes, please tell me how you would like your name to appear, down to the initials. I will send you a picture of the plaque before it is made, and nothing will go up until you are happy with it.\n\nIf you would rather we kept it quiet, a word from you is all it takes.\n\nWith gratitude,\n[Gift officer]",
+        "c": "A yes for one use only. A new use needs a new yes"
+      },
+      {
+        "s": 3,
+        "t": "Choose a design",
+        "f": "Associate Director",
+        "to": "Managing Director",
+        "r": "R02",
+        "sj": "Named space: a simpler design, or $1,400 more? By January 12",
+        "b": "Hello [Name],\n\nI need one decision from you by **January 12**.\n\nThe named space was planned at **$9,000**. The current design costs **$10,400**. I see three choices.\n1. A simpler design, inside the $9,000. It adds about two weeks.\n2. Keep the design, and approve $1,400 more.\n3. Pause, and explain why to the donor.\n\nI suggest the first. Four checks are still open, so the two weeks cost us little, and all six projects together would then be **$445 under budget**.\n\nIf you agree, I will ask for a new proof and the gift officer will show it to the donor first.\n\n[Associate Director]",
+        "c": "Nothing is ordered before the decision and the donor’s yes"
+      },
+      {
+        "s": 3,
+        "t": "Ask a vendor for a quote",
+        "f": "Associate Director",
+        "to": "Vendor 2",
+        "r": "R02",
+        "sj": "Request for a revised quote and proof",
+        "b": "Hello [Name],\n\nThank you for your first design. We are looking at a simpler version and would like a new quote and proof.\n\nCould you please send:\n1. The price of each part, including installation.\n2. The time you need after we approve the proof.\n3. How many changes are included.\n4. The last day we can change or cancel without a charge.\n5. How long the quote is good for.\n\nPlease leave the name blank for now. We will send the exact wording once it is approved.\n\nThis is a request for a price only, and not yet an order.\n\nThank you,\n[Associate Director]",
+        "c": "Finance approves the cost before any order"
+      },
+      {
+        "s": 4,
+        "t": "Ask what the donor thought",
+        "f": "Gift officer 3",
+        "to": "Donor 09",
+        "o": "O091",
+        "sj": "What should we tell you next time?",
+        "b": "Dear [Name],\n\nI hope the Research Translation report found you well. We worked hard on it, and I would like to know if it worked for you.\n\nWhat stayed with you? Was there something you wanted to know and could not find? And would you like the next one longer, shorter, or simply a phone call?\n\nPlease be frank. If you skipped to the last page, that is useful to know too.\n\nThere is nothing to give and nothing to sign. I only want the next one to be worth your time.\n\nWarmly,\n[Gift officer]",
+        "c": "The answer goes into the donor’s plan the same day"
+      },
+      {
+        "s": 4,
+        "t": "Invite alumni to a conversation",
+        "f": "Alumni Relations and Resource Development",
+        "to": "Alumni who asked to hear from us",
+        "fd": "F12",
+        "sj": "Come and sit in on a Tuesday night",
+        "b": "Dear [Name],\n\nOn Tuesday nights, eleven people who work in government come back to school. They bring real budgets and real problems, and they help each other solve them.\n\nWe would like you to join the conversation. You know what it is to do that work, and they would learn from you.\n\nWe are choosing a date for spring. Would you rather come in person, join online, or have a short summary sent to you? Just reply with one word.\n\nWe hope to see you.\n\n[Alumni Relations and Resource Development]",
+        "c": "Sent only to alumni who agreed to hear from us"
+      },
+      {
+        "s": 4,
+        "t": "Monday note to the Managing Director",
+        "f": "Associate Director",
+        "to": "Managing Director",
+        "sj": "Three things for Monday",
+        "b": "Hello [Name],\n\nHere is where donor reports stand this week. Of 24, **3 are sent, 9 are ready and 12 are waiting**.\n\n1. **Two are late and ready.** Gift officers 1 and 2 can send them today, each with a personal note.\n2. **Three funds have a money question.** One is with finance and due January 12. Two have no date yet, and I would like your help to set one.\n3. **January is about 16 hours short.** Six shared templates would close most of the gap. I suggest we start in February and share the editing until then.\n\nI need one answer from you on Monday: who can set the dates for the two open fund questions?\n\n[Associate Director]",
+        "c": "Figures are from December 26, before any changes on this page"
+      },
+      {
+        "s": 4,
+        "t": "Look back at the quarter",
+        "f": "Associate Director",
+        "to": "Gift officers, finance, communications and programs",
+        "sj": "What worked this quarter, and what should we stop?",
+        "b": "Hello everyone,\n\nThank you for this quarter. Before the next one starts, I would like us to spend forty-five minutes on three questions.\n\nDid we keep our promises to donors on time?\nWhat did donors tell us they valued?\nWhat took too long, and can we stop doing it?\n\nPlease bring one example of a report that went well, and one that was harder than it should have been. I will bring the figures.\n\nWe will leave with two changes to make and a name beside each.\n\nCoffee is on me.\n\n[Associate Director]",
+        "c": "Donor comments are shared without names"
+      }
+    ],
+    "stages": [
+      [
+        "Prepare",
+        "Gather the facts and the story"
+      ],
+      [
+        "Check",
+        "Settle what is open"
+      ],
+      [
+        "Send",
+        "Give the donor good news, on time"
+      ],
+      [
+        "Recognize",
+        "Thank people the way they wish"
+      ],
+      [
+        "Listen",
+        "Learn, and decide what is next"
+      ]
+    ],
+    "areas": [
+      {
+        "id": "a1",
+        "n": "Stewardship Strategy and Reporting",
+        "s": "Strategy and reporting",
+        "d": [
+          [
+            "Develop and carry out stewardship plans for significant, complex donors, with gift officers",
+            "plan:D01",
+            "12 plans, month by month"
+          ],
+          [
+            "Manage reporting for endowed and expendable funds",
+            "list:all",
+            "24 reports, three levels of care"
+          ],
+          [
+            "Gather and shape content from faculty, students, staff and program leaders",
+            "sop:1",
+            "Four voices, one paragraph"
+          ],
+          [
+            "Coordinate with finance, financial aid and program areas on accurate, timely reports",
+            "funds",
+            "12 funds matched to the ledger"
+          ],
+          [
+            "Draft and edit impact reports, acknowledgment letters and correspondence",
+            "piece:impact",
+            "A finished report, letter and four tones"
+          ],
+          [
+            "Track stewardship activities and communications in a database",
+            "log",
+            "Where every report is now"
+          ]
+        ]
+      },
+      {
+        "id": "a2",
+        "n": "Writing, Editing, and Communications",
+        "s": "Writing and editing",
+        "d": [
+          [
+            "Write and edit donor and alumni communications that show impact",
+            "piece:alumni",
+            "38 people, and an alumni update"
+          ],
+          [
+            "Contribute to proposals, cases for support, campaign and event materials",
+            "piece:case",
+            "One finished example of each"
+          ],
+          [
+            "Work with experts to turn complex information into clear content",
+            "plain",
+            "Faculty language, then plain language"
+          ],
+          [
+            "Review for accuracy, tone, consistency and editorial standards",
+            "edit",
+            "One paragraph, with every edit explained"
+          ],
+          [
+            "Coordinate reviews and approvals",
+            "raci",
+            "Who has the next yes"
+          ]
+        ]
+      },
+      {
+        "id": "a3",
+        "n": "Donor Recognition",
+        "s": "Recognition",
+        "d": [
+          [
+            "Manage recognition projects that match donor wishes and agreements",
+            "rec:R03",
+            "Six projects, six checks each"
+          ],
+          [
+            "Develop and maintain honor rolls, donor walls, plaques and named spaces",
+            "recs",
+            "A hallway, and a care calendar"
+          ],
+          [
+            "Partner with gift officers on outreach and recognition requests",
+            "sop:3",
+            "The next question for each officer"
+          ]
+        ]
+      },
+      {
+        "id": "a4",
+        "n": "Program Operations",
+        "s": "Program operations",
+        "d": [
+          [
+            "Develop and maintain program systems, processes and materials",
+            "sops",
+            "A steady week, and the kit behind it"
+          ],
+          [
+            "Monitor timelines, budgets and expenses, with finance",
+            "budget",
+            "Calendar, hours and budget"
+          ],
+          [
+            "Work with vendors on recognition items and materials",
+            "budget",
+            "Six orders, from quote to installed"
+          ],
+          [
+            "Identify better practices, workflows and donor experience",
+            "ai",
+            "Four improvements, before and after"
+          ],
+          [
+            "Perform other related duties as assigned",
+            "s96",
+            "96 situations, with a plan for each"
+          ]
+        ]
+      }
+    ],
+    "funds": [
+      "F06",
+      "F07",
+      "F08"
+    ]
+  }
+}

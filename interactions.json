@@ -1,0 +1,202 @@
+{
+  "passed": 49,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Baseline operational totals and financial bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "Every original route and index entry retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Future plan toggles do not alter actual report counts",
+      "status": "PASS"
+    },
+    {
+      "name": "Cannot record a held or projected-ready case",
+      "status": "PASS"
+    },
+    {
+      "name": "Real ready release captures all immutable fields",
+      "status": "PASS"
+    },
+    {
+      "name": "Released checks and signer cannot be reopened",
+      "status": "PASS"
+    },
+    {
+      "name": "Undo removes release and feedback snapshots",
+      "status": "PASS"
+    },
+    {
+      "name": "Recorded late release is not credited as timely",
+      "status": "PASS"
+    },
+    {
+      "name": "Due-today release counts in numerator and denominator",
+      "status": "PASS"
+    },
+    {
+      "name": "Historical early releases record on-time signal, outside due cohort",
+      "status": "PASS"
+    },
+    {
+      "name": "Feedback coverage ignores unsent records",
+      "status": "PASS"
+    },
+    {
+      "name": "Finance correction adjusts actual available without forecast contamination",
+      "status": "PASS"
+    },
+    {
+      "name": "Real fund exception cannot be wiped out by plan",
+      "status": "PASS"
+    },
+    {
+      "name": "Plan check toggle records actual check, not projected check",
+      "status": "PASS"
+    },
+    {
+      "name": "What-if recognition bid cannot clear recorded cost",
+      "status": "PASS"
+    },
+    {
+      "name": "Scenario pause does not pause actual project",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual revised quote evidence and reversal",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual pause prevents clearance even with all six checks",
+      "status": "PASS"
+    },
+    {
+      "name": "Gift officer view restricts case, contextual email and recognition",
+      "status": "PASS"
+    },
+    {
+      "name": "Filter scope: board, actual list and CSV preserve row grain",
+      "status": "PASS"
+    },
+    {
+      "name": "Finance viewpoint remains unchanged under what-if switches",
+      "status": "PASS"
+    },
+    {
+      "name": "VERITAS filter uses actual status, planned count and scoped data",
+      "status": "PASS"
+    },
+    {
+      "name": "Probability histogram normalized and aligns expected count",
+      "status": "PASS"
+    },
+    {
+      "name": "Stress opening all future checks never overflows histogram",
+      "status": "PASS"
+    },
+    {
+      "name": "Monte Carlo comparisons preserve actual mutations and selected case",
+      "status": "PASS"
+    },
+    {
+      "name": "Trend holdout benchmark and independent three-month arithmetic",
+      "status": "PASS"
+    },
+    {
+      "name": "Cost sensitivity reconciles cash-only benefit and costs",
+      "status": "PASS"
+    },
+    {
+      "name": "Capacity scenario responds to 140% demand and 95h at 90%",
+      "status": "PASS"
+    },
+    {
+      "name": "All 18 emails populated with copy/download and context",
+      "status": "PASS"
+    },
+    {
+      "name": "All 24 contextual drafts contain no external sending action",
+      "status": "PASS"
+    },
+    {
+      "name": "Leadership status reconciles overdue holds, scoped portfolio & feedback",
+      "status": "PASS"
+    },
+    {
+      "name": "Roadmap tasks and baseline contracts update independently",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid deep-link routes produce recoverable index prompt",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved visit validation rejects malformed version state",
+      "status": "PASS"
+    },
+    {
+      "name": "New 19-duty page architecture and direct routes preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "Every duty map click and next/previous navigation state",
+      "status": "PASS"
+    },
+    {
+      "name": "All 19 duty exhibits rendered together for printing",
+      "status": "PASS"
+    },
+    {
+      "name": "Every workbench mode renders without non-finite values",
+      "status": "PASS"
+    },
+    {
+      "name": "Tier allocation, annual gifts, and five-year synthetic history reconcile",
+      "status": "PASS"
+    },
+    {
+      "name": "Chapter viewer preserves seven original timestamps and complete transcript",
+      "status": "PASS"
+    },
+    {
+      "name": "Both realistic visual concepts are integrated alongside original exhibits",
+      "status": "PASS"
+    },
+    {
+      "name": "Gift officer view excludes unrelated donor histories",
+      "status": "PASS"
+    },
+    {
+      "name": "New duty report board always shows actual checks, not future approvals",
+      "status": "PASS"
+    },
+    {
+      "name": "Recognition panel distinguishes recorded quote and scenario",
+      "status": "PASS"
+    },
+    {
+      "name": "SMARTER section contains dynamic measurement contract and VERITAS source boundary",
+      "status": "PASS"
+    },
+    {
+      "name": "All enriched email drafts retain audience, review and operational details",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed duty IDs and corrupted saved state fail safely",
+      "status": "PASS"
+    },
+    {
+      "name": "Process map actual scope and counts agree with the ledger",
+      "status": "PASS"
+    },
+    {
+      "name": "Previous v2.8 route and index preserved",
+      "status": "PASS"
+    }
+  ]
+}

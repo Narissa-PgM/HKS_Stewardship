@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "embedded_assets": [
+    "HKS_Stewardship_Records.xlsx",
+    "HKS_Stewardship_Brief.pdf",
+    "career-profile.html",
+    "sample-leadership-reports.pdf",
+    "HKS_Stewardship_Email_Playbook.md"
+  ],
+  "duplicate_static_ids": 0,
+  "all_static_companion_links": "PASS",
+  "original_index_entries": 165,
+  "revised_index_entries": 207,
+  "original_popup_routes": 362,
+  "revised_popup_routes": 382,
+  "original_routes_lost": 0,
+  "JD_duties": 19,
+  "baseline": {
+    "sent": 3,
+    "ready": 9,
+    "hold": 12,
+    "available": 169000,
+    "fund_exceptions": [
+      "F06",
+      "F07",
+      "F08"
+    ],
+    "recognition_budget": 17250,
+    "recognition_forecast": 18205
+  },
+  "new_color_pairs_contrast": {
+    "#175860 / #ffffff": 8.07,
+    "#a51c30 / #ffffff": 7.48,
+    "#13243b / #ffffff": 15.63,
+    "#46506a / #ffffff": 8.03,
+    "#175860 / #e3f0f1": 6.92,
+    "#7f1424 / #fbeef0": 9.17,
+    "#ffffff / #a51c30": 7.48
+  },
+  "workbook_cached_formula_checks": "PASS"
+}
